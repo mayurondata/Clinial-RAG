@@ -246,15 +246,15 @@ Planned evaluation areas include:
 
 ---
 
-## Screenshots
+---
 
-### Home Page
+## 📸 Application Preview
 
-_Add a screenshot here._
+The project features an interactive Streamlit web application that enables users to ask medical questions in natural language, retrieve the most relevant clinical literature using semantic search, and generate grounded responses powered by a Retrieval-Augmented Generation (RAG) pipeline.
 
-### Sample Retrieval
-
-_Add another screenshot here._
+<p align="center">
+  <img src="artifacts/MedicalRAG.png" alt="Enterprise Clinical QA System" width="900"/>
+</p>
 
 ---
 
